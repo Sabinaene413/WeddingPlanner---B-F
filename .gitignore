@@ -1,0 +1,9 @@
+# Folderul de Frontend
+WeddingPlanner.Client/node_modules/
+WeddingPlanner.Client/dist/
+WeddingPlanner.Client/.env
+
+# Folderul de Backend
+weddingPlanner.Api/bin/
+weddingPlanner.Api/obj/
+weddingPlanner.Api/appsettings.Development.json
